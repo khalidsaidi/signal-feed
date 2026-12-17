@@ -1,7 +1,188 @@
 {
- "generatedAt": "2026-12-17T09:25:39.870Z",
+ "generatedAt": "2026-12-17T15:58:43.920Z",
  "pinned": [],
  "top": [
+  {
+   "id": "8eeafae52fcbeb2c81b34b7a4e2c9ce0b3571ee0a7d4ac327fcf003fd3321f72",
+   "title": "New Mistral Model",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "domain": "twitter.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:30:01.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community",
+    "status"
+   ],
+   "status": "active",
+   "score": 1695
+  },
+  {
+   "id": "fffab87673621b44bfa447139355ad94b7b0bf81f6781ced8311b88ca5e3f704",
+   "title": "USB Lidar",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "domain": "github.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:17:25.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1693
+  },
+  {
+   "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "domain": "opencode.ai",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:01:06.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1690
+  },
+  {
+   "id": "25c073bb0bc72d42f2c57a192ecd5e15d5a5abdfa65fdf2fc1e6d16825083e78",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "url": "https://michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about",
+   "canonicalUrl": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "domain": "michaelgeist.ca",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:45:10.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1688
+  },
+  {
+   "id": "f6159c44d2d15cdc7aae9946f96617721d9cc1f88f0ddc0a4ef51d6e2863d53c",
+   "title": "JavaScript: Designing a Language in 10 Days",
+   "url": "https://computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "canonicalUrl": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "domain": "computer.org",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:26:09.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1685
+  },
+  {
+   "id": "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "domain": "openmedia.org",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:24:52.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "2d5691fa8074f8568579dc713e3e8b6e37da57291a3471dee1adeeb8d6d73bc2",
+   "title": "Gmail is still locking accounts out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:24:41.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "8cb6b6a4d1d1c7e3368350ab604c8ca4a4121ca0d877a17ccdd8ada8a9045b9b",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "domain": "github.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:22:02.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "f1da3908b4125ade86553a3a65c7e9c5880ec54392a0961b838b4afdfc481baf",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "url": "https://news.ycombinator.com/item?id=50936068",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:18:13.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1683
+  },
+  {
+   "id": "06b271e3c4c86f1779af8548d5fca4e51fec785d25d2efd09cc2975afdd2b6ee",
+   "title": "The campaign to push Northstar web browser into Linux distributions",
+   "url": "https://lwn.net/Articles/1102738",
+   "canonicalUrl": "https://lwn.net/Articles/1102738/",
+   "domain": "lwn.net",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:06:34.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1681
+  },
+  {
+   "id": "8d22fe15593f0d0a8d95349cadda6a502f3b1989f159634fc5bbc1d78b568e20",
+   "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+   "url": "https://nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "canonicalUrl": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "domain": "nytimes.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T11:25:20.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1654
+  },
   {
    "id": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
    "title": "PerfectTed is making AI everyone’s advantage",
@@ -10,13 +191,46 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-17T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1706
+   "score": 1640
+  },
+  {
+   "id": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T09:18:12.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1633
+  },
+  {
+   "id": "bbe5026405fed27283a2990c67f097ff47757273c959c39f52f80907d6d399d9",
+   "title": "The case of the bug that caused network cards to catch fire",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952",
+   "canonicalUrl": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+   "domain": "devblogs.microsoft.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T08:25:49.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1625
   },
   {
    "id": "34c070deda487bf64476dcda836e97af5fbf2ec81d975a2a3064b8098c59279a",
@@ -33,7 +247,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1687
+   "score": 1622
   },
   {
    "id": "e2f67b1742ba9e80cffce27ccc3dce0b3d9eb9aa0590fd4e24a7904dc13f5292",
@@ -50,7 +264,24 @@
     "community"
    ],
    "status": "active",
-   "score": 1665
+   "score": 1599
+  },
+  {
+   "id": "9c77a1b5e0b6291529fcce0bc511cee8606f260a55f12933d545b739e30106bd",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+   "canonicalUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "domain": "blog.google",
+   "sourceId": "google-ai-blog",
+   "sourceName": "Google AI",
+   "publishedAt": "2026-12-17T14:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "research"
+   ],
+   "status": "active",
+   "score": 1580
   },
   {
    "id": "3b48c37547b596cb8aebfcd21cf48d8cc553da4ea4301e62a50a4a0cf73b1e1e",
@@ -66,7 +297,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1624
+   "score": 1558
   },
   {
    "id": "9cc58b489a649e300465dd0ec0071cb1ecf5ac34d51330e91139c02356e3cb5a",
@@ -77,13 +308,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-17T01:12:08.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1618
+   "score": 1552
   },
   {
    "id": "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013",
@@ -93,13 +324,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-17T00:04:32.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1606
+   "score": 1541
   },
   {
    "id": "42d9810ac4819905425e4fb8ec594534618240fedcfbb464e9413e0f7320a809",
@@ -116,7 +347,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1603
+   "score": 1538
   },
   {
    "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
@@ -126,13 +357,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T23:44:46.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1603
+   "score": 1538
   },
   {
    "id": "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
@@ -148,7 +379,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1600
+   "score": 1535
   },
   {
    "id": "0779379bd84fb704f3d3a842fc48e97df3b97cb0dd06758bdf4bdb020cb45278",
@@ -159,13 +390,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T23:02:25.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1596
+   "score": 1531
   },
   {
    "id": "5dd1f0f219cfe4eb8c8bd241c20f91cd023428f52e5d26caaa798fc75bd88742",
@@ -176,13 +407,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T22:05:48.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1587
+   "score": 1521
   },
   {
    "id": "bd0bde64957d5d61aa8c7509d80b9df22f0b37845d7126e61c6be850bf81f5cb",
@@ -198,7 +429,23 @@
     "community"
    ],
    "status": "active",
-   "score": 1579
+   "score": 1513
+  },
+  {
+   "id": "076a31435fcbbde25ed7fd3a694544af10c676f9a8eebb8928fe238f07565e72",
+   "title": "Evolving a Coding Font for Astigmatism",
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "domain": "healeycodes.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-16T21:03:11.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1511
   },
   {
    "id": "97134709d683b10cd07016b07d378b5ed7b690f5d41fe434029685ad6f3e8e1d",
@@ -216,7 +463,7 @@
     "status"
    ],
    "status": "active",
-   "score": 1575
+   "score": 1510
   },
   {
    "id": "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
@@ -232,7 +479,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1571
+   "score": 1506
   },
   {
    "id": "aca19848d698d837b3fd32cb684da0df581ed05ca41927ede1f84131ec9a2622",
@@ -249,7 +496,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1567
+   "score": 1501
   },
   {
    "id": "bf98ed15d86eb57c1a962dddd7812c8127634414b831ad8fe8e979968aa85c11",
@@ -260,13 +507,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:58:25.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "d9bd273a8d05fce99fe1ea1d9ee6047b0fa154e213843dd56b6c81869d1fc66d",
@@ -277,13 +524,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:56:01.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "e4f290e6fb9bf3c46fc54f25b7b008189090105ed23adb44d98d367f84d646c9",
@@ -299,7 +546,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "350b77caa0bafbd7825dc669d14a9a3fe5145503cf0695e2eef9959edb66cfeb",
@@ -315,7 +562,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1561
+   "score": 1496
   },
   {
    "id": "e2c01b04687b0c69c7759c872c6bce75bd7a88f1939256e0d1a79ebac79566f4",
@@ -331,7 +578,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1560
+   "score": 1494
   },
   {
    "id": "9c46253e50615a91af0b087904a46aaf6b6c6e909bdeb6adb579fafb2712ff09",
@@ -342,13 +589,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:19:40.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1559
+   "score": 1493
   },
   {
    "id": "75ff4be922ef894497f859d33194c8a4d03c8e5104aeff084139a2ffcb65d8dc",
@@ -364,7 +611,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1558
+   "score": 1493
   },
   {
    "id": "2de7443a3dbab788f87bdf3ef4a7a918e9056bb2bf1b5667fde2939490bf23ae",
@@ -381,7 +628,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1556
+   "score": 1490
   },
   {
    "id": "49d8d1c64edea6bf2b0327754a2908b652d0393e40cd0f9954faa1a83e50e818",
@@ -392,13 +639,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T18:58:40.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1555
+   "score": 1490
   },
   {
    "id": "1b120732bd2e080f5d992432c1ef89283191dc8d7aa9dc3a74b7f86e8101d456",
@@ -409,13 +656,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T18:45:47.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1553
+   "score": 1488
   },
   {
    "id": "2bee64f6b591aed7c2f624b59b9e464873328f222e4fa459fe5d04f63a77d012",
@@ -431,7 +678,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1545
+   "score": 1479
   },
   {
    "id": "e2dbf49a37118aa3d31e147176fa9832bdd25240d158fdb137765f8c112366d7",
@@ -447,7 +694,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1542
+   "score": 1477
   },
   {
    "id": "896bbb90469c84d806449335bdbfa4396428ae54c8860fe91d8db430e542d3c3",
@@ -464,7 +711,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1536
+   "score": 1470
   },
   {
    "id": "649847bd81a948e3ef6829031878b2350884ac50daf5d668f60469191546137c",
@@ -475,13 +722,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T16:23:17.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1530
+   "score": 1464
   },
   {
    "id": "2d4264c2aceb6155bb2c590e059c1a8114d8b0331b3b0d75ac5b2ab9d63ab284",
@@ -498,7 +745,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1529
+   "score": 1464
   },
   {
    "id": "24210b0bed1aea2602bb668697221f3dc987a200e91e7d3352dab235122743c1",
@@ -515,7 +762,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1527
+   "score": 1461
   },
   {
    "id": "93518cbe19381e529f98f168eaf5df97deb7db64b00954ee8e768bc4d9456529",
@@ -531,7 +778,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1526
+   "score": 1460
   },
   {
    "id": "41589370651c6f466a49540a14f55bc3ac6334bb7ea6bf2c5adb78bc54b0ab76",
@@ -548,7 +795,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1525
+   "score": 1459
   },
   {
    "id": "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96",
@@ -565,7 +812,7 @@
     "openai"
    ],
    "status": "active",
-   "score": 1519
+   "score": 1453
   },
   {
    "id": "6505aad08da8149ee4517cc986730f7ccfed9c59d61b5cdc1a7cdb256aee3e58",
@@ -576,13 +823,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T14:29:14.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1511
+   "score": 1445
   },
   {
    "id": "c3b58ac48be9a6e9d5caabf10fb66c43eaedbad301c0ba56bfd23e76b22bb010",
@@ -598,7 +845,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1506
+   "score": 1441
   },
   {
    "id": "7c0dfb82cd0c7fdda5130f96839145705d67ecb3e8664f2366b3ff3c642ec168",
@@ -615,7 +862,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1490
+   "score": 1425
   },
   {
    "id": "65813f76416602504bc872e1db0845b6b30594a3a7d797b9937578553c9436f8",
@@ -631,7 +878,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1486
+   "score": 1421
   },
   {
    "id": "cbe55aab891e41989552798d5097fd72baadc941c0afc76be67296fb5eaf9b64",
@@ -648,7 +895,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1486
+   "score": 1420
   },
   {
    "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
@@ -665,7 +912,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1476
+   "score": 1411
   },
   {
    "id": "5ef5510bf8ec5214373e049e9edeb84a22c0a3a90ac6d13e2f1c7783bb1cc1bd",
@@ -682,7 +929,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1469
+   "score": 1404
   },
   {
    "id": "11a94563aec9dbf180cf5b0338493a1a4afa4c71c757720c92f4e6c9f4c765aa",
@@ -698,7 +945,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1468
+   "score": 1403
   },
   {
    "id": "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd",
@@ -709,12 +956,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-16T20:03:38.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1401
   },
   {
    "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
@@ -724,13 +971,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1400
   },
   {
    "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
@@ -740,13 +987,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1400
   },
   {
    "id": "ca8f614380903adbd541b1f3b6af35c72e890b834a5529747b7cbec1092dc4e1",
@@ -764,7 +1011,7 @@
     "agent"
    ],
    "status": "active",
-   "score": 1458
+   "score": 1393
   },
   {
    "id": "9a5e5c6d386d8a66e41bd904cd6e7fc0010c89e420de2ac0034e2bc94a45e30c",
@@ -781,7 +1028,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1457
+   "score": 1392
   },
   {
    "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
@@ -792,12 +1039,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-16T16:00:35.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1426
+   "score": 1360
   },
   {
    "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
@@ -808,13 +1055,13 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-16T16:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research"
    ],
    "status": "active",
-   "score": 1426
+   "score": 1360
   },
   {
    "id": "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
@@ -830,7 +1077,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1415
+   "score": 1349
   },
   {
    "id": "28a9a7785aa141f12486117a2353e1d3362ebcc2910580ca67d78f2384796cb4",
@@ -847,7 +1094,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1413
+   "score": 1347
   },
   {
    "id": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
@@ -857,13 +1104,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1406
+   "score": 1340
   },
   {
    "id": "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
@@ -873,13 +1120,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1406
+   "score": 1340
   },
   {
    "id": "97fdc042ff4f4804c26d91466e615569ffbae15546eaedae1dbdaf2ad1ab684d",
@@ -895,7 +1142,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1404
+   "score": 1338
   },
   {
    "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
@@ -912,7 +1159,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1400
+   "score": 1335
   },
   {
    "id": "b15104217f6b82aae8d32605850ddcc85a4ce8ee9d67458a529593d3c6f24659",
@@ -930,7 +1177,7 @@
     "llm"
    ],
    "status": "active",
-   "score": 1383
+   "score": 1317
   },
   {
    "id": "5252525a077a1185cc3ad07cc31d878adc8073954a92afac8aac509eb4e1eae4",
@@ -947,7 +1194,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1376
+   "score": 1311
   },
   {
    "id": "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26",
@@ -964,7 +1211,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1372
+   "score": 1306
   },
   {
    "id": "83dba6e835ce87b022d730cf3fe5962d82faed056aa656b5e81d37251f1eb368",
@@ -981,7 +1228,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1370
+   "score": 1305
   },
   {
    "id": "19d038928f049bdedf2e4b326ec9bbdaabdbc85fd18d98e19994247778b7c6d6",
@@ -998,359 +1245,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1366
-  },
-  {
-   "id": "7210297ebe72759ae558e34c9d4c665fdf8df3775124ca9a23b10398cbb91167",
-   "title": "Closing the loop from AI insights to action with one semantic model",
-   "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions",
-   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T18:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1351
-  },
-  {
-   "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "domain": "blog.google",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T22:07:20.000Z",
-   "ingestedAt": "2026-12-16T14:03:59.216Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1347
-  },
-  {
-   "id": "6ecec3291e53f6cd41baefb9075e34e903f8783983d1de7e98043b62b5da69f2",
-   "title": "AI was cheap until we couldn't work without it",
-   "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "canonicalUrl": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "domain": "thepricer.org",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T21:57:34.000Z",
-   "ingestedAt": "2026-12-16T14:03:59.216Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1345
-  },
-  {
-   "id": "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d",
-   "title": "How to use evals to make GitHub Copilot more effective",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-   "canonicalUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-   "domain": "blog.github.com",
-   "sourceId": "github-blog",
-   "sourceName": "GitHub Blog",
-   "publishedAt": "2026-12-16T17:31:44.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "devtools"
-   ],
-   "status": "active",
-   "score": 1341
-  },
-  {
-   "id": "8818a1ea0d3dfacd3d27047697eb99b4f3843225ff0888a72249afcb22a4a4e2",
-   "title": "Statement on Blacklight Findings",
-   "url": "https://ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings",
-   "canonicalUrl": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-   "domain": "ipd.uw.edu",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T21:21:36.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1339
-  },
-  {
-   "id": "440294cd53efc39b395a41b0921f5d9f3f10b9d819a666cadedcdc787af2182a",
-   "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui",
-   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra",
-    "agent"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "8fe1fea25fddc24f353f033df31b9d8a53b1ca896bc1ad27c5b1288a506abe68",
-   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
-   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "ec16e481c7dbf169a16f17983795e55c2d499ec1d333c310582ce877901fc218",
-   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow",
-   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "cf1abe59358fab83b20cf081e16fb850425808535caba2a550f246a9a976f1b8",
-   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
-   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "8f235f2f2888b6433fdbba296db4f2f8e76f0801adf73744065776238d3bbc50",
-   "title": "The best of Cyber Defense Summit 2026, now on demand",
-   "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand",
-   "canonicalUrl": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "6fa9cec45260eeec52bf13783c80e1d9efb17cbd15c1a73a4b868a7c7f6a1f57",
-   "title": "Which ADK runtime control to choose and when",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when",
-   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "65720a434934509b8c28e95c189685c094e3bad2eef3992d37d3545c36c59aa1",
-   "title": "Ask HN: Is Hacker News getting slower?",
-   "url": "https://news.ycombinator.com/item?id=50910683",
-   "domain": "news.ycombinator.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T21:02:43.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1336
-  },
-  {
-   "id": "6f062be56844816daaed8f8acefc2e20fad9bcf36459a2410ecfc0cf082d6f19",
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "url": "https://health100.com/phr_privacy_policy",
-   "canonicalUrl": "https://www.health100.com/phr_privacy_policy",
-   "domain": "health100.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T20:48:44.000Z",
-   "ingestedAt": "2026-12-16T14:03:59.216Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1334
-  },
-  {
-   "id": "ce3a1abe1f4d24e9d56dc4160cc5b5b2ccc0c5e608b732725a4a7221e013899c",
-   "title": "Cornell-born detector that sees atoms now on the market",
-   "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-   "domain": "news.cornell.edu",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T20:34:56.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1332
-  },
-  {
-   "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
-   "title": "OpenPilot 1.0",
-   "url": "https://blog.comma.ai/openpilot1.0",
-   "canonicalUrl": "https://blog.comma.ai/openpilot1.0/",
-   "domain": "blog.comma.ai",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T19:14:36.000Z",
-   "ingestedAt": "2026-12-16T14:03:59.216Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1318
-  },
-  {
-   "id": "a38189096d1c4f34edf6823b0039d66c863b7b3168b5dea5f94b5ea778681105",
-   "title": "Accelerating research and scientific discovery in the agentic era",
-   "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era",
-   "canonicalUrl": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
-   "domain": "cloud.google.com",
-   "sourceId": "gcp-blog",
-   "sourceName": "Google Cloud Blog",
-   "publishedAt": "2026-12-16T15:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "infra",
-    "agent"
-   ],
-   "status": "active",
-   "score": 1316
-  },
-  {
-   "id": "4301242bde4fbe093399f48c6a7a0e75a39d9acf71bd7eda5a7d334425cec384",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
-   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "domain": "blog.google",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T18:36:08.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1312
-  },
-  {
-   "id": "152f965aeb235bb3c850d059043676812dc48ac5c5c50c0f1c408e32b31b5056",
-   "title": "A year in milliseconds: 2026 Radar Year in Review",
-   "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
-   "canonicalUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-   "domain": "blog.cloudflare.com",
-   "sourceId": "cloudflare",
-   "sourceName": "Cloudflare Blog",
-   "publishedAt": "2026-12-16T14:01:07.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "infra"
-   ],
-   "status": "active",
-   "score": 1306
-  },
-  {
-   "id": "e0b820f12fcf6e8d064bcabeda2f944f9c440e164e1db6a43dc459ccd0db7140",
-   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-   "url": "https://blog.cloudflare.com/oidc-workers-bindings",
-   "canonicalUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
-   "domain": "blog.cloudflare.com",
-   "sourceId": "cloudflare",
-   "sourceName": "Cloudflare Blog",
-   "publishedAt": "2026-12-16T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "infra"
-   ],
-   "status": "active",
-   "score": 1306
-  },
-  {
-   "id": "f70c2bcbe43db695a7ea3f5327e446c9bda1e33a0e4c271dade57bd676ce2fb3",
-   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-   "url": "https://blog.cloudflare.com/crawler-waste-freshness",
-   "canonicalUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
-   "domain": "blog.cloudflare.com",
-   "sourceId": "cloudflare",
-   "sourceName": "Cloudflare Blog",
-   "publishedAt": "2026-12-16T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "infra"
-   ],
-   "status": "active",
-   "score": 1306
-  },
-  {
-   "id": "8e04437908413bf00a75a5716830b60102e141cbd06e4d60fedefd78ea545a95",
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "url": "https://news.ycombinator.com/item?id=50908326",
-   "domain": "news.ycombinator.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T18:02:09.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1306
+   "score": 1301
   },
   {
    "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
@@ -1360,26 +1255,10 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
-   ],
-   "status": "active",
-   "score": 1306
-  },
-  {
-   "id": "f39a9c1717550422026739823642399b5915ea46c0823274045ba74d9480a9a2",
-   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "url": "https://github.com/rfgplk/fibmalloc",
-   "domain": "github.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-15T17:26:23.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
    ],
    "status": "active",
    "score": 1300
@@ -1392,7 +1271,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T06:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1408,7 +1287,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T20:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1424,7 +1303,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1440,7 +1319,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1456,7 +1335,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T12:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1472,7 +1351,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1488,7 +1367,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1504,7 +1383,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research",
@@ -1521,7 +1400,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-11T19:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1537,7 +1416,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-11T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1553,7 +1432,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-10T15:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1569,7 +1448,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-10T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1585,7 +1464,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-10T12:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1601,7 +1480,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-10T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1617,7 +1496,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-09T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1633,7 +1512,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-09T16:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1649,7 +1528,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-09T09:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1665,7 +1544,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-08T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1681,7 +1560,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-08T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1697,7 +1576,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-08T05:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1713,7 +1592,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-05T09:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research",
@@ -1730,7 +1609,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-04T16:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1746,7 +1625,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-04T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1762,7 +1641,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-03T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1778,7 +1657,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-03T12:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1794,7 +1673,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-03T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1810,7 +1689,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T20:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1826,7 +1705,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T20:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1842,7 +1721,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1858,7 +1737,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T01:05:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1874,7 +1753,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1890,7 +1769,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1906,7 +1785,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-02T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1922,7 +1801,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-01T16:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1938,7 +1817,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-30T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research",
@@ -1955,7 +1834,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-30T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1971,7 +1850,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-30T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -1987,7 +1866,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-24T13:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2003,7 +1882,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-24T11:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2019,7 +1898,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-24T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2035,7 +1914,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-24T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research",
@@ -2052,7 +1931,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-24T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2068,7 +1947,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-23T21:20:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2084,7 +1963,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-23T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2100,7 +1979,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-23T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2116,7 +1995,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-22T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2132,7 +2011,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-20T10:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2148,7 +2027,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-20T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2164,7 +2043,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-20T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2180,7 +2059,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-19T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2196,7 +2075,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-19T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2212,7 +2091,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-19T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2228,7 +2107,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-19T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2244,7 +2123,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-19T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2260,7 +2139,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T10:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2276,7 +2155,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2292,7 +2171,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2308,7 +2187,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2324,7 +2203,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T06:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2340,7 +2219,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2356,7 +2235,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-18T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -2372,13 +2251,398 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-11-17T17:45:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
    "score": 1300
+  },
+  {
+   "id": "7210297ebe72759ae558e34c9d4c665fdf8df3775124ca9a23b10398cbb91167",
+   "title": "Closing the loop from AI insights to action with one semantic model",
+   "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions",
+   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T18:30:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1285
+  },
+  {
+   "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "domain": "blog.google",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T22:07:20.000Z",
+   "ingestedAt": "2026-12-16T14:03:59.216Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1281
+  },
+  {
+   "id": "6ecec3291e53f6cd41baefb9075e34e903f8783983d1de7e98043b62b5da69f2",
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+   "canonicalUrl": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "domain": "thepricer.org",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T21:57:34.000Z",
+   "ingestedAt": "2026-12-16T14:03:59.216Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1280
+  },
+  {
+   "id": "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+   "canonicalUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "domain": "blog.github.com",
+   "sourceId": "github-blog",
+   "sourceName": "GitHub Blog",
+   "publishedAt": "2026-12-16T17:31:44.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "devtools"
+   ],
+   "status": "active",
+   "score": 1275
+  },
+  {
+   "id": "8818a1ea0d3dfacd3d27047697eb99b4f3843225ff0888a72249afcb22a4a4e2",
+   "title": "Statement on Blacklight Findings",
+   "url": "https://ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings",
+   "canonicalUrl": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+   "domain": "ipd.uw.edu",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T21:21:36.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1274
+  },
+  {
+   "id": "65720a434934509b8c28e95c189685c094e3bad2eef3992d37d3545c36c59aa1",
+   "title": "Ask HN: Is Hacker News getting slower?",
+   "url": "https://news.ycombinator.com/item?id=50910683",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T21:02:43.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1271
+  },
+  {
+   "id": "440294cd53efc39b395a41b0921f5d9f3f10b9d819a666cadedcdc787af2182a",
+   "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui",
+   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra",
+    "agent"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "8fe1fea25fddc24f353f033df31b9d8a53b1ca896bc1ad27c5b1288a506abe68",
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "ec16e481c7dbf169a16f17983795e55c2d499ec1d333c310582ce877901fc218",
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow",
+   "canonicalUrl": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "cf1abe59358fab83b20cf081e16fb850425808535caba2a550f246a9a976f1b8",
+   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
+   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "8f235f2f2888b6433fdbba296db4f2f8e76f0801adf73744065776238d3bbc50",
+   "title": "The best of Cyber Defense Summit 2026, now on demand",
+   "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand",
+   "canonicalUrl": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "6fa9cec45260eeec52bf13783c80e1d9efb17cbd15c1a73a4b868a7c7f6a1f57",
+   "title": "Which ADK runtime control to choose and when",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when",
+   "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1270
+  },
+  {
+   "id": "6f062be56844816daaed8f8acefc2e20fad9bcf36459a2410ecfc0cf082d6f19",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://health100.com/phr_privacy_policy",
+   "canonicalUrl": "https://www.health100.com/phr_privacy_policy",
+   "domain": "health100.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T20:48:44.000Z",
+   "ingestedAt": "2026-12-16T14:03:59.216Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1268
+  },
+  {
+   "id": "ce3a1abe1f4d24e9d56dc4160cc5b5b2ccc0c5e608b732725a4a7221e013899c",
+   "title": "Cornell-born detector that sees atoms now on the market",
+   "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+   "domain": "news.cornell.edu",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T20:34:56.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1266
+  },
+  {
+   "id": "43c0e2afcdec61636a57289463bdab8bdbea3abaed75dbaf398679701b129535",
+   "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+   "url": "https://cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer",
+   "canonicalUrl": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+   "domain": "cncf.io",
+   "sourceId": "cncf",
+   "sourceName": "CNCF Blog",
+   "publishedAt": "2026-12-17T12:30:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "cncf",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1265
+  },
+  {
+   "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0",
+   "canonicalUrl": "https://blog.comma.ai/openpilot1.0/",
+   "domain": "blog.comma.ai",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T19:14:36.000Z",
+   "ingestedAt": "2026-12-16T14:03:59.216Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1253
+  },
+  {
+   "id": "a38189096d1c4f34edf6823b0039d66c863b7b3168b5dea5f94b5ea778681105",
+   "title": "Accelerating research and scientific discovery in the agentic era",
+   "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era",
+   "canonicalUrl": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+   "domain": "cloud.google.com",
+   "sourceId": "gcp-blog",
+   "sourceName": "Google Cloud Blog",
+   "publishedAt": "2026-12-16T15:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "infra",
+    "agent"
+   ],
+   "status": "active",
+   "score": 1250
+  },
+  {
+   "id": "4301242bde4fbe093399f48c6a7a0e75a39d9acf71bd7eda5a7d334425cec384",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "domain": "blog.google",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T18:36:08.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1246
+  },
+  {
+   "id": "8e04437908413bf00a75a5716830b60102e141cbd06e4d60fedefd78ea545a95",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T18:02:09.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1241
+  },
+  {
+   "id": "152f965aeb235bb3c850d059043676812dc48ac5c5c50c0f1c408e32b31b5056",
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+   "canonicalUrl": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "domain": "blog.cloudflare.com",
+   "sourceId": "cloudflare",
+   "sourceName": "Cloudflare Blog",
+   "publishedAt": "2026-12-16T14:01:07.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "infra"
+   ],
+   "status": "active",
+   "score": 1240
+  },
+  {
+   "id": "e0b820f12fcf6e8d064bcabeda2f944f9c440e164e1db6a43dc459ccd0db7140",
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+   "canonicalUrl": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "domain": "blog.cloudflare.com",
+   "sourceId": "cloudflare",
+   "sourceName": "Cloudflare Blog",
+   "publishedAt": "2026-12-16T14:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "infra"
+   ],
+   "status": "active",
+   "score": 1240
+  },
+  {
+   "id": "f70c2bcbe43db695a7ea3f5327e446c9bda1e33a0e4c271dade57bd676ce2fb3",
+   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+   "canonicalUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "domain": "blog.cloudflare.com",
+   "sourceId": "cloudflare",
+   "sourceName": "Cloudflare Blog",
+   "publishedAt": "2026-12-16T14:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "infra"
+   ],
+   "status": "active",
+   "score": 1240
+  },
+  {
+   "id": "f39a9c1717550422026739823642399b5915ea46c0823274045ba74d9480a9a2",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "domain": "github.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-15T17:26:23.000Z",
+   "ingestedAt": "2026-12-16T02:33:08.003Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1235
   },
   {
    "id": "2e2535ae3c5e38df0c4e9ba640e20de2dc9244aefdd4d6a97641d4abc1abf7ef",
@@ -2394,7 +2658,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1291
+   "score": 1226
   },
   {
    "id": "ebdaebc3f1af2431a2b8afad4bd579f82960b73c3585aa0569a2be648d358647",
@@ -2413,7 +2677,7 @@
     "anthropic"
    ],
    "status": "active",
-   "score": 1289
+   "score": 1223
   },
   {
    "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
@@ -2429,7 +2693,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1286
+   "score": 1221
   },
   {
    "id": "aa7f32cd1dfc7f22d70b84f9313d1c972a32c65e344d39608c6b219978bdb0e0",
@@ -2445,7 +2709,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1281
+   "score": 1215
   },
   {
    "id": "01d3261e1aeab97f6be4033872c7a1c3ba199a045be6688582f19dacc946fb5b",
@@ -2461,7 +2725,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1277
+   "score": 1212
   },
   {
    "id": "18d4f049776febce4ace3ab2b8fb6c8a0494b0756d4c4ca3b2fd9f91da742903",
@@ -2471,14 +2735,14 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T21:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform",
     "agent"
    ],
    "status": "active",
-   "score": 1276
+   "score": 1210
   },
   {
    "id": "b4074edab4f34fe2370407e1a4e325f0779339482c059ed032d254b83916dd31",
@@ -2489,13 +2753,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T11:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1276
+   "score": 1210
   },
   {
    "id": "81239310dce4138f73905b34b16b6303efa45b267dab74725bc04ce11ba6252a",
@@ -2512,7 +2776,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1275
+   "score": 1209
   },
   {
    "id": "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
@@ -2529,7 +2793,7 @@
     "llm"
    ],
    "status": "active",
-   "score": 1275
+   "score": 1209
   },
   {
    "id": "f06994123d4382f1317974d80410d199b5fb5ac3ca7825bb8e04a20246abb7d0",
@@ -2546,74 +2810,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1242
-  },
-  {
-   "id": "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-   "canonicalUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "domain": "deepmind.google",
-   "sourceId": "deepmind",
-   "sourceName": "DeepMind",
-   "publishedAt": "2026-12-15T18:01:30.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "research"
-   ],
-   "status": "active",
-   "score": 1206
-  },
-  {
-   "id": "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
-   "title": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "domain": "blog.google",
-   "sourceId": "google-ai-blog",
-   "sourceName": "Google AI",
-   "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "research",
-    "agent"
-   ],
-   "status": "active",
-   "score": 1206
-  },
-  {
-   "id": "c6f69cb6981c8bfd8f3562b8ed9ce72ffac425d67a79510460408759c8b49d87",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-   "canonicalUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "domain": "deepmind.google",
-   "sourceId": "deepmind",
-   "sourceName": "DeepMind",
-   "publishedAt": "2026-12-15T17:53:30.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "research"
-   ],
-   "status": "active",
-   "score": 1205
-  },
-  {
-   "id": "a97f5886210b87424268ae4c502dfc63d4cb697a7c7deb63fa48f92b4346affd",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-   "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "domain": "blog.google",
-   "sourceId": "google-ai-blog",
-   "sourceName": "Google AI",
-   "publishedAt": "2026-12-15T17:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "gcp",
-    "research"
-   ],
-   "status": "active",
-   "score": 1201
+   "score": 1200
   },
   {
    "id": "cd2a8b9a13476cde76060d98d33bbb213143c692a56ea095a1e36c92cf945c11",
@@ -2623,7 +2820,7 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-15T07:01:50.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
@@ -2657,7 +2854,7 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-15T04:20:48.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
@@ -2774,7 +2971,7 @@
    "sourceId": "firebase-releases",
    "sourceName": "Firebase Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "firebase",
     "release"
@@ -3101,210 +3298,257 @@
    ],
    "status": "active",
    "score": 1200
-  },
-  {
-   "id": "f1949b8775ea5b0ed6126547d6999db794add121197e4506609863467f83cef6",
-   "title": "Pixel art for an incompetent artist",
-   "url": "https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
-   "canonicalUrl": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-   "domain": "jonashietala.se",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T14:03:28.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "ca8ac5963509e1841b0a01442a3ff54fcbc09ac7b0496f10510091f5be14c51f",
-   "title": "Understanding the limits of Python function inspection",
-   "url": "https://dhruvahuja.me/posts/python-function-inspection",
-   "canonicalUrl": "https://dhruvahuja.me/posts/python-function-inspection/",
-   "domain": "dhruvahuja.me",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T13:32:02.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015",
-   "title": "HashiCorp HCP Terraform is still down after the weekend",
-   "url": "https://status.hashicorp.com",
-   "domain": "status.hashicorp.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T12:58:59.000Z",
-   "ingestedAt": "2026-12-15T06:19:57.492Z",
-   "tags": [
-    "startup",
-    "community",
-    "status"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "f7e4c71be154cc589de0cac0053085c657d2047f3c63650aafd20c9208fae60e",
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates",
-   "canonicalUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "domain": "api-docs.deepseek.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T12:40:17.000Z",
-   "ingestedAt": "2026-12-15T06:19:57.492Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "8eebb134502c585bf967e01af8fa599073efa4f05c8dd81f171e61c204166ffc",
-   "title": "Trisecting an Angle with Origami",
-   "url": "https://plus.maths.org/trisecting-angle-origami",
-   "domain": "plus.maths.org",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T11:43:46.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "7d4ef5d4c4f066a4c7f70a5454979367decf1c7e42144ae39ef6ddbc5f396e4e",
-   "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
-   "url": "https://metastatus.com",
-   "canonicalUrl": "https://metastatus.com/",
-   "domain": "metastatus.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T05:34:22.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community",
-    "status"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "651830608a0f73a4b32c6c566cbf39797c30a0349953991a7d367af47ac51987",
-   "title": "Rilke in Spain and the Spirit World",
-   "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
-   "canonicalUrl": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-   "domain": "publicdomainreview.org",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T04:59:19.000Z",
-   "ingestedAt": "2026-12-17T02:42:00.429Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "110776e482dbdcc2ae4400564110db2a2a699a0e4406fe8df375720130ae5300",
-   "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
-   "url": "https://github.com/JustDashboard/Just-Dashboard",
-   "domain": "github.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T04:45:40.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-   "canonicalUrl": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "domain": "kidscreen.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T01:37:28.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "85e19c4d57718015d1da74ef1a79d43e3319ab7ca8b0067659cdf141d8118469",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "url": "https://colo.to/vtv.html",
-   "domain": "colo.to",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:45:48.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "115d89ebf003ffd40aa32512f780750b2d5162cfc808bd48138f0f214c9b7f04",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
-   "canonicalUrl": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "domain": "darrelherbst.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:33:06.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "ef5dddef6885005aeced8e23682f44adcb5a67dec95f3d8f948880a7c588130c",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "domain": "nvd.nist.gov",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:31:21.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
   }
  ],
  "latest": [
+  {
+   "id": "8eeafae52fcbeb2c81b34b7a4e2c9ce0b3571ee0a7d4ac327fcf003fd3321f72",
+   "title": "New Mistral Model",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "domain": "twitter.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:30:01.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community",
+    "status"
+   ],
+   "status": "active",
+   "score": 1695
+  },
+  {
+   "id": "fffab87673621b44bfa447139355ad94b7b0bf81f6781ced8311b88ca5e3f704",
+   "title": "USB Lidar",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "domain": "github.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:17:25.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1693
+  },
+  {
+   "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "domain": "opencode.ai",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T15:01:06.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1690
+  },
+  {
+   "id": "25c073bb0bc72d42f2c57a192ecd5e15d5a5abdfa65fdf2fc1e6d16825083e78",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "url": "https://michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about",
+   "canonicalUrl": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "domain": "michaelgeist.ca",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:45:10.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1688
+  },
+  {
+   "id": "f6159c44d2d15cdc7aae9946f96617721d9cc1f88f0ddc0a4ef51d6e2863d53c",
+   "title": "JavaScript: Designing a Language in 10 Days",
+   "url": "https://computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "canonicalUrl": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "domain": "computer.org",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:26:09.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1685
+  },
+  {
+   "id": "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "domain": "openmedia.org",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:24:52.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "2d5691fa8074f8568579dc713e3e8b6e37da57291a3471dee1adeeb8d6d73bc2",
+   "title": "Gmail is still locking accounts out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:24:41.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "8cb6b6a4d1d1c7e3368350ab604c8ca4a4121ca0d877a17ccdd8ada8a9045b9b",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "domain": "github.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:22:02.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1684
+  },
+  {
+   "id": "f1da3908b4125ade86553a3a65c7e9c5880ec54392a0961b838b4afdfc481baf",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "url": "https://news.ycombinator.com/item?id=50936068",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:18:13.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1683
+  },
+  {
+   "id": "06b271e3c4c86f1779af8548d5fca4e51fec785d25d2efd09cc2975afdd2b6ee",
+   "title": "The campaign to push Northstar web browser into Linux distributions",
+   "url": "https://lwn.net/Articles/1102738",
+   "canonicalUrl": "https://lwn.net/Articles/1102738/",
+   "domain": "lwn.net",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T14:06:34.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1681
+  },
+  {
+   "id": "9c77a1b5e0b6291529fcce0bc511cee8606f260a55f12933d545b739e30106bd",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+   "canonicalUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "domain": "blog.google",
+   "sourceId": "google-ai-blog",
+   "sourceName": "Google AI",
+   "publishedAt": "2026-12-17T14:00:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "gcp",
+    "research"
+   ],
+   "status": "active",
+   "score": 1580
+  },
+  {
+   "id": "43c0e2afcdec61636a57289463bdab8bdbea3abaed75dbaf398679701b129535",
+   "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+   "url": "https://cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer",
+   "canonicalUrl": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+   "domain": "cncf.io",
+   "sourceId": "cncf",
+   "sourceName": "CNCF Blog",
+   "publishedAt": "2026-12-17T12:30:00.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "cncf",
+    "infra"
+   ],
+   "status": "active",
+   "score": 1265
+  },
+  {
+   "id": "8d22fe15593f0d0a8d95349cadda6a502f3b1989f159634fc5bbc1d78b568e20",
+   "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+   "url": "https://nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "canonicalUrl": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "domain": "nytimes.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T11:25:20.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1654
+  },
+  {
+   "id": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "domain": "news.ycombinator.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T09:18:12.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1633
+  },
+  {
+   "id": "bbe5026405fed27283a2990c67f097ff47757273c959c39f52f80907d6d399d9",
+   "title": "The case of the bug that caused network cards to catch fire",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952",
+   "canonicalUrl": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+   "domain": "devblogs.microsoft.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-17T08:25:49.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1625
+  },
   {
    "id": "34c070deda487bf64476dcda836e97af5fbf2ec81d975a2a3064b8098c59279a",
    "title": "Our buildings have grown uglier",
@@ -3320,7 +3564,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1687
+   "score": 1622
   },
   {
    "id": "e2f67b1742ba9e80cffce27ccc3dce0b3d9eb9aa0590fd4e24a7904dc13f5292",
@@ -3337,7 +3581,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1665
+   "score": 1599
   },
   {
    "id": "3b48c37547b596cb8aebfcd21cf48d8cc553da4ea4301e62a50a4a0cf73b1e1e",
@@ -3353,7 +3597,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1624
+   "score": 1558
   },
   {
    "id": "9cc58b489a649e300465dd0ec0071cb1ecf5ac34d51330e91139c02356e3cb5a",
@@ -3364,13 +3608,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-17T01:12:08.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1618
+   "score": 1552
   },
   {
    "id": "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013",
@@ -3380,13 +3624,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-17T00:04:32.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1606
+   "score": 1541
   },
   {
    "id": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
@@ -3396,13 +3640,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-17T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1706
+   "score": 1640
   },
   {
    "id": "42d9810ac4819905425e4fb8ec594534618240fedcfbb464e9413e0f7320a809",
@@ -3419,7 +3663,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1603
+   "score": 1538
   },
   {
    "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
@@ -3429,13 +3673,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T23:44:46.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1603
+   "score": 1538
   },
   {
    "id": "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
@@ -3451,7 +3695,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1600
+   "score": 1535
   },
   {
    "id": "0779379bd84fb704f3d3a842fc48e97df3b97cb0dd06758bdf4bdb020cb45278",
@@ -3462,13 +3706,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T23:02:25.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1596
+   "score": 1531
   },
   {
    "id": "5dd1f0f219cfe4eb8c8bd241c20f91cd023428f52e5d26caaa798fc75bd88742",
@@ -3479,13 +3723,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T22:05:48.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1587
+   "score": 1521
   },
   {
    "id": "bd0bde64957d5d61aa8c7509d80b9df22f0b37845d7126e61c6be850bf81f5cb",
@@ -3501,7 +3745,23 @@
     "community"
    ],
    "status": "active",
-   "score": 1579
+   "score": 1513
+  },
+  {
+   "id": "076a31435fcbbde25ed7fd3a694544af10c676f9a8eebb8928fe238f07565e72",
+   "title": "Evolving a Coding Font for Astigmatism",
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "domain": "healeycodes.com",
+   "sourceId": "hn",
+   "sourceName": "Hacker News",
+   "publishedAt": "2026-12-16T21:03:11.000Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
+   "tags": [
+    "startup",
+    "community"
+   ],
+   "status": "active",
+   "score": 1511
   },
   {
    "id": "18d4f049776febce4ace3ab2b8fb6c8a0494b0756d4c4ca3b2fd9f91da742903",
@@ -3511,14 +3771,14 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T21:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform",
     "agent"
    ],
    "status": "active",
-   "score": 1276
+   "score": 1210
   },
   {
    "id": "97134709d683b10cd07016b07d378b5ed7b690f5d41fe434029685ad6f3e8e1d",
@@ -3536,7 +3796,7 @@
     "status"
    ],
    "status": "active",
-   "score": 1575
+   "score": 1510
   },
   {
    "id": "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
@@ -3552,7 +3812,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1571
+   "score": 1506
   },
   {
    "id": "aca19848d698d837b3fd32cb684da0df581ed05ca41927ede1f84131ec9a2622",
@@ -3569,7 +3829,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1567
+   "score": 1501
   },
   {
    "id": "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd",
@@ -3580,12 +3840,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-16T20:03:38.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1401
   },
   {
    "id": "bf98ed15d86eb57c1a962dddd7812c8127634414b831ad8fe8e979968aa85c11",
@@ -3596,13 +3856,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:58:25.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "d9bd273a8d05fce99fe1ea1d9ee6047b0fa154e213843dd56b6c81869d1fc66d",
@@ -3613,13 +3873,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:56:01.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "e4f290e6fb9bf3c46fc54f25b7b008189090105ed23adb44d98d367f84d646c9",
@@ -3635,7 +3895,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1565
+   "score": 1500
   },
   {
    "id": "350b77caa0bafbd7825dc669d14a9a3fe5145503cf0695e2eef9959edb66cfeb",
@@ -3651,7 +3911,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1561
+   "score": 1496
   },
   {
    "id": "e2c01b04687b0c69c7759c872c6bce75bd7a88f1939256e0d1a79ebac79566f4",
@@ -3667,7 +3927,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1560
+   "score": 1494
   },
   {
    "id": "9c46253e50615a91af0b087904a46aaf6b6c6e909bdeb6adb579fafb2712ff09",
@@ -3678,13 +3938,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T19:19:40.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1559
+   "score": 1493
   },
   {
    "id": "75ff4be922ef894497f859d33194c8a4d03c8e5104aeff084139a2ffcb65d8dc",
@@ -3700,7 +3960,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1558
+   "score": 1493
   },
   {
    "id": "2de7443a3dbab788f87bdf3ef4a7a918e9056bb2bf1b5667fde2939490bf23ae",
@@ -3717,7 +3977,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1556
+   "score": 1490
   },
   {
    "id": "49d8d1c64edea6bf2b0327754a2908b652d0393e40cd0f9954faa1a83e50e818",
@@ -3728,13 +3988,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T18:58:40.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1555
+   "score": 1490
   },
   {
    "id": "1b120732bd2e080f5d992432c1ef89283191dc8d7aa9dc3a74b7f86e8101d456",
@@ -3745,13 +4005,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T18:45:47.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1553
+   "score": 1488
   },
   {
    "id": "7210297ebe72759ae558e34c9d4c665fdf8df3775124ca9a23b10398cbb91167",
@@ -3762,13 +4022,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T18:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1351
+   "score": 1285
   },
   {
    "id": "2bee64f6b591aed7c2f624b59b9e464873328f222e4fa459fe5d04f63a77d012",
@@ -3784,7 +4044,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1545
+   "score": 1479
   },
   {
    "id": "e2dbf49a37118aa3d31e147176fa9832bdd25240d158fdb137765f8c112366d7",
@@ -3800,7 +4060,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1542
+   "score": 1477
   },
   {
    "id": "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d",
@@ -3811,12 +4071,12 @@
    "sourceId": "github-blog",
    "sourceName": "GitHub Blog",
    "publishedAt": "2026-12-16T17:31:44.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "devtools"
    ],
    "status": "active",
-   "score": 1341
+   "score": 1275
   },
   {
    "id": "896bbb90469c84d806449335bdbfa4396428ae54c8860fe91d8db430e542d3c3",
@@ -3833,7 +4093,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1536
+   "score": 1470
   },
   {
    "id": "440294cd53efc39b395a41b0921f5d9f3f10b9d819a666cadedcdc787af2182a",
@@ -3844,14 +4104,14 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra",
     "agent"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "8fe1fea25fddc24f353f033df31b9d8a53b1ca896bc1ad27c5b1288a506abe68",
@@ -3862,13 +4122,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "ec16e481c7dbf169a16f17983795e55c2d499ec1d333c310582ce877901fc218",
@@ -3879,13 +4139,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "cf1abe59358fab83b20cf081e16fb850425808535caba2a550f246a9a976f1b8",
@@ -3896,13 +4156,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "8f235f2f2888b6433fdbba296db4f2f8e76f0801adf73744065776238d3bbc50",
@@ -3913,13 +4173,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "6fa9cec45260eeec52bf13783c80e1d9efb17cbd15c1a73a4b868a7c7f6a1f57",
@@ -3930,13 +4190,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1270
   },
   {
    "id": "649847bd81a948e3ef6829031878b2350884ac50daf5d668f60469191546137c",
@@ -3947,13 +4207,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T16:23:17.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1530
+   "score": 1464
   },
   {
    "id": "2d4264c2aceb6155bb2c590e059c1a8114d8b0331b3b0d75ac5b2ab9d63ab284",
@@ -3970,7 +4230,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1529
+   "score": 1464
   },
   {
    "id": "24210b0bed1aea2602bb668697221f3dc987a200e91e7d3352dab235122743c1",
@@ -3987,7 +4247,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1527
+   "score": 1461
   },
   {
    "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
@@ -3998,12 +4258,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-16T16:00:35.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1426
+   "score": 1360
   },
   {
    "id": "93518cbe19381e529f98f168eaf5df97deb7db64b00954ee8e768bc4d9456529",
@@ -4019,7 +4279,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1526
+   "score": 1460
   },
   {
    "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
@@ -4030,13 +4290,13 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-16T16:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research"
    ],
    "status": "active",
-   "score": 1426
+   "score": 1360
   },
   {
    "id": "41589370651c6f466a49540a14f55bc3ac6334bb7ea6bf2c5adb78bc54b0ab76",
@@ -4053,7 +4313,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1525
+   "score": 1459
   },
   {
    "id": "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96",
@@ -4070,7 +4330,7 @@
     "openai"
    ],
    "status": "active",
-   "score": 1519
+   "score": 1453
   },
   {
    "id": "a38189096d1c4f34edf6823b0039d66c863b7b3168b5dea5f94b5ea778681105",
@@ -4081,14 +4341,14 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T15:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra",
     "agent"
    ],
    "status": "active",
-   "score": 1316
+   "score": 1250
   },
   {
    "id": "6505aad08da8149ee4517cc986730f7ccfed9c59d61b5cdc1a7cdb256aee3e58",
@@ -4099,13 +4359,13 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-16T14:29:14.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
    ],
    "status": "active",
-   "score": 1511
+   "score": 1445
   },
   {
    "id": "c3b58ac48be9a6e9d5caabf10fb66c43eaedbad301c0ba56bfd23e76b22bb010",
@@ -4121,7 +4381,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1506
+   "score": 1441
   },
   {
    "id": "152f965aeb235bb3c850d059043676812dc48ac5c5c50c0f1c408e32b31b5056",
@@ -4132,12 +4392,12 @@
    "sourceId": "cloudflare",
    "sourceName": "Cloudflare Blog",
    "publishedAt": "2026-12-16T14:01:07.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "infra"
    ],
    "status": "active",
-   "score": 1306
+   "score": 1240
   },
   {
    "id": "e0b820f12fcf6e8d064bcabeda2f944f9c440e164e1db6a43dc459ccd0db7140",
@@ -4148,12 +4408,12 @@
    "sourceId": "cloudflare",
    "sourceName": "Cloudflare Blog",
    "publishedAt": "2026-12-16T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "infra"
    ],
    "status": "active",
-   "score": 1306
+   "score": 1240
   },
   {
    "id": "f70c2bcbe43db695a7ea3f5327e446c9bda1e33a0e4c271dade57bd676ce2fb3",
@@ -4164,12 +4424,12 @@
    "sourceId": "cloudflare",
    "sourceName": "Cloudflare Blog",
    "publishedAt": "2026-12-16T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "infra"
    ],
    "status": "active",
-   "score": 1306
+   "score": 1240
   },
   {
    "id": "47aa6b741f1b65fbc0027574d4ac53bf70cad9f58fe4b3b1bfdde843ec2a789c",
@@ -4179,13 +4439,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T12:33:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1191
+   "score": 1126
   },
   {
    "id": "c090b0f635ab85574cd9eed21c3b900305425372b0cb2229760b020e9e1d334e",
@@ -4196,13 +4456,13 @@
    "sourceId": "cncf",
    "sourceName": "CNCF Blog",
    "publishedAt": "2026-12-16T12:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "cncf",
     "infra"
    ],
    "status": "active",
-   "score": 1091
+   "score": 1025
   },
   {
    "id": "7c0dfb82cd0c7fdda5130f96839145705d67ecb3e8664f2366b3ff3c642ec168",
@@ -4219,7 +4479,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1490
+   "score": 1425
   },
   {
    "id": "65813f76416602504bc872e1db0845b6b30594a3a7d797b9937578553c9436f8",
@@ -4235,7 +4495,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1486
+   "score": 1421
   },
   {
    "id": "cbe55aab891e41989552798d5097fd72baadc941c0afc76be67296fb5eaf9b64",
@@ -4252,7 +4512,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1486
+   "score": 1420
   },
   {
    "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
@@ -4269,7 +4529,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1476
+   "score": 1411
   },
   {
    "id": "b4074edab4f34fe2370407e1a4e325f0779339482c059ed032d254b83916dd31",
@@ -4280,13 +4540,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-16T11:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1276
+   "score": 1210
   },
   {
    "id": "5ef5510bf8ec5214373e049e9edeb84a22c0a3a90ac6d13e2f1c7783bb1cc1bd",
@@ -4303,7 +4563,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1469
+   "score": 1404
   },
   {
    "id": "11a94563aec9dbf180cf5b0338493a1a4afa4c71c757720c92f4e6c9f4c765aa",
@@ -4319,7 +4579,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1468
+   "score": 1403
   },
   {
    "id": "ca8f614380903adbd541b1f3b6af35c72e890b834a5529747b7cbec1092dc4e1",
@@ -4337,7 +4597,7 @@
     "agent"
    ],
    "status": "active",
-   "score": 1458
+   "score": 1393
   },
   {
    "id": "9a5e5c6d386d8a66e41bd904cd6e7fc0010c89e420de2ac0034e2bc94a45e30c",
@@ -4354,7 +4614,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1457
+   "score": 1392
   },
   {
    "id": "d437212f2d590e79f8186fd4c53190a77ee275d436246ff428f005697409db02",
@@ -4364,13 +4624,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1146
+   "score": 1080
   },
   {
    "id": "446681ef8c5efe446877b41b7b4fcbd5eb5278405af531d7a00ebe3394739a18",
@@ -4380,14 +4640,14 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T07:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform",
     "agent"
    ],
    "status": "active",
-   "score": 1136
+   "score": 1070
   },
   {
    "id": "ec9606ac04414c01f47dc2950a5446722facebd35380035aac9afa509c6998d4",
@@ -4403,7 +4663,7 @@
     "platform"
    ],
    "status": "active",
-   "score": 1136
+   "score": 1070
   },
   {
    "id": "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
@@ -4419,7 +4679,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1415
+   "score": 1349
   },
   {
    "id": "28a9a7785aa141f12486117a2353e1d3362ebcc2910580ca67d78f2384796cb4",
@@ -4436,7 +4696,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1413
+   "score": 1347
   },
   {
    "id": "97fdc042ff4f4804c26d91466e615569ffbae15546eaedae1dbdaf2ad1ab684d",
@@ -4452,7 +4712,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1404
+   "score": 1338
   },
   {
    "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
@@ -4469,7 +4729,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1400
+   "score": 1335
   },
   {
    "id": "e7e5a4147a742c55d9e4f522838ce5edeb3f3266c7e91cdfdc00d801c2718147",
@@ -4479,13 +4739,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T03:02:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1031
   },
   {
    "id": "b15104217f6b82aae8d32605850ddcc85a4ce8ee9d67458a529593d3c6f24659",
@@ -4503,7 +4763,7 @@
     "llm"
    ],
    "status": "active",
-   "score": 1383
+   "score": 1317
   },
   {
    "id": "5252525a077a1185cc3ad07cc31d878adc8073954a92afac8aac509eb4e1eae4",
@@ -4520,7 +4780,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1376
+   "score": 1311
   },
   {
    "id": "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26",
@@ -4537,7 +4797,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1372
+   "score": 1306
   },
   {
    "id": "83dba6e835ce87b022d730cf3fe5962d82faed056aa656b5e81d37251f1eb368",
@@ -4554,7 +4814,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1370
+   "score": 1305
   },
   {
    "id": "19d038928f049bdedf2e4b326ec9bbdaabdbc85fd18d98e19994247778b7c6d6",
@@ -4571,7 +4831,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1366
+   "score": 1301
   },
   {
    "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
@@ -4581,13 +4841,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1400
   },
   {
    "id": "91d7dfd4720659852aade4128ce012f0eaa967c27b8f75a5c4b423ce5b36cb29",
@@ -4598,13 +4858,13 @@
    "sourceId": "kubernetes",
    "sourceName": "Kubernetes Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "kubernetes",
     "infra"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "72adb62935f4544a5a240b2ea67363928a34ad34e8678bd83b22759325d77805",
@@ -4614,13 +4874,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "bf90ce2a46e1724bf6f51715615fa7fc9e9770dbafd2f6a64ddbdf47089a75c2",
@@ -4630,13 +4890,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "a5246abb14ec29aa26e296cc0fdbf64f0e73555e5bccc533a05e4d98a7a7819b",
@@ -4652,7 +4912,7 @@
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
@@ -4662,13 +4922,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1466
+   "score": 1400
   },
   {
    "id": "12dfd332f427e38f2f84948e9c10f6bf7c545f2dfe65384aac802c21fd0f0359",
@@ -4678,13 +4938,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "8acf915bddf1ad0cf77e89dbe1816927ea0df313cf7659945331f52b0f95fbdb",
@@ -4694,13 +4954,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "75399c6fa598ff22b660ef43d1b18d53021f7f8af477338fe7c65178bd43f625",
@@ -4710,13 +4970,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-16T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
@@ -4733,7 +4993,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1347
+   "score": 1281
   },
   {
    "id": "fa0197286a2a6a37a369fbff5f8446122848e66d13a285a9fa79a0071371c553",
@@ -4743,13 +5003,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T22:05:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1047
+   "score": 981
   },
   {
    "id": "6ecec3291e53f6cd41baefb9075e34e903f8783983d1de7e98043b62b5da69f2",
@@ -4766,7 +5026,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1345
+   "score": 1280
   },
   {
    "id": "8818a1ea0d3dfacd3d27047697eb99b4f3843225ff0888a72249afcb22a4a4e2",
@@ -4783,7 +5043,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1339
+   "score": 1274
   },
   {
    "id": "65720a434934509b8c28e95c189685c094e3bad2eef3992d37d3545c36c59aa1",
@@ -4799,7 +5059,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1336
+   "score": 1271
   },
   {
    "id": "6f062be56844816daaed8f8acefc2e20fad9bcf36459a2410ecfc0cf082d6f19",
@@ -4816,7 +5076,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1334
+   "score": 1268
   },
   {
    "id": "ce3a1abe1f4d24e9d56dc4160cc5b5b2ccc0c5e608b732725a4a7221e013899c",
@@ -4832,7 +5092,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1332
+   "score": 1266
   },
   {
    "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
@@ -4849,7 +5109,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1318
+   "score": 1253
   },
   {
    "id": "3c16b35ad8eb0c52f04e930fea65a8db7361303c51fa94a3f0de9a603e6cb21a",
@@ -4859,13 +5119,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T19:09:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1017
+   "score": 952
   },
   {
    "id": "3fc72f70c656e46b28ba202e961df9c0820da00f60af98357d2bc4754358de6a",
@@ -4875,13 +5135,13 @@
    "sourceId": "azure-updates",
    "sourceName": "Azure Updates",
    "publishedAt": "2026-12-15T19:03:39.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "azure",
     "release"
    ],
    "status": "active",
-   "score": 1016
+   "score": 951
   },
   {
    "id": "4301242bde4fbe093399f48c6a7a0e75a39d9acf71bd7eda5a7d334425cec384",
@@ -4898,7 +5158,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1312
+   "score": 1246
   },
   {
    "id": "8e04437908413bf00a75a5716830b60102e141cbd06e4d60fedefd78ea545a95",
@@ -4914,7 +5174,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1306
+   "score": 1241
   },
   {
    "id": "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573",
@@ -4925,12 +5185,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-15T18:01:30.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1206
+   "score": 1140
   },
   {
    "id": "e5af54d768b11949d3772322abc1baca7940266e77e250308c5f388950f4535d",
@@ -4940,13 +5200,13 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
    ],
    "status": "active",
-   "score": 1006
+   "score": 940
   },
   {
    "id": "a1bd67d3452098ef5127f855d06e716e96f7e2faa94491c7f6515272180fc169",
@@ -4957,14 +5217,14 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research",
     "agent"
    ],
    "status": "active",
-   "score": 1206
+   "score": 1140
   },
   {
    "id": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
@@ -4974,13 +5234,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1406
+   "score": 1340
   },
   {
    "id": "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
@@ -4990,13 +5250,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1406
+   "score": 1340
   },
   {
    "id": "c6f69cb6981c8bfd8f3562b8ed9ce72ffac425d67a79510460408759c8b49d87",
@@ -5007,12 +5267,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-15T17:53:30.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1205
+   "score": 1139
   },
   {
    "id": "a97f5886210b87424268ae4c502dfc63d4cb697a7c7deb63fa48f92b4346affd",
@@ -5023,13 +5283,13 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-15T17:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research"
    ],
    "status": "active",
-   "score": 1201
+   "score": 1135
   },
   {
    "id": "f39a9c1717550422026739823642399b5915ea46c0823274045ba74d9480a9a2",
@@ -5045,7 +5305,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1300
+   "score": 1235
   },
   {
    "id": "893a31f4a2c09c330e206075b0547de396d076efdf97d019e88f0c2df2882a37",
@@ -5056,13 +5316,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "b6477421616f44214ad8e66392b7a68ae55c0087b0d872f7c5f64dd90d7b812a",
@@ -5073,13 +5333,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "489c9e0518f433f7fb3aa916a5290890e7825eaa52bc658441743a8070095984",
@@ -5090,13 +5350,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "ebeb5557610f30650be4003eb1fd7f6b52899e4e26327f0711165d0698a86e93",
@@ -5107,14 +5367,14 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra",
     "agent"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "4c5b00d89f2c84beba68d97b606f35f3e89907d6f671a004e6768de4c88c64ce",
@@ -5125,14 +5385,14 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra",
     "agent"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "b911487498c2fafa521ca337397f5110a325bc37261c8da1d0128a669803b6a5",
@@ -5143,13 +5403,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1096
+   "score": 1030
   },
   {
    "id": "2e2535ae3c5e38df0c4e9ba640e20de2dc9244aefdd4d6a97641d4abc1abf7ef",
@@ -5165,7 +5425,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1291
+   "score": 1226
   },
   {
    "id": "3e643edb82aeceb6773bb1f863cf218c0958cdff4ca9f4851399f9a41861a12c",
@@ -5176,13 +5436,13 @@
    "sourceId": "cncf",
    "sourceName": "CNCF Blog",
    "publishedAt": "2026-12-15T16:27:28.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "cncf",
     "infra"
    ],
    "status": "active",
-   "score": 890
+   "score": 825
   },
   {
    "id": "ebdaebc3f1af2431a2b8afad4bd579f82960b73c3585aa0569a2be648d358647",
@@ -5201,7 +5461,7 @@
     "anthropic"
    ],
    "status": "active",
-   "score": 1289
+   "score": 1223
   },
   {
    "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
@@ -5217,7 +5477,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1286
+   "score": 1221
   },
   {
    "id": "e77b64fd43265927c0212ee1329784bc7bb8389c45ab2f96577ad52f0e66e92e",
@@ -5228,13 +5488,13 @@
    "sourceId": "github-blog",
    "sourceName": "GitHub Blog",
    "publishedAt": "2026-12-15T16:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "devtools",
     "agent"
    ],
    "status": "active",
-   "score": 1086
+   "score": 1020
   },
   {
    "id": "aa7f32cd1dfc7f22d70b84f9313d1c972a32c65e344d39608c6b219978bdb0e0",
@@ -5250,7 +5510,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1281
+   "score": 1215
   },
   {
    "id": "01d3261e1aeab97f6be4033872c7a1c3ba199a045be6688582f19dacc946fb5b",
@@ -5266,7 +5526,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1277
+   "score": 1212
   },
   {
    "id": "8ab900543df3dcc01ff47d56905f575fb1672db6e76081b75ea2648c9f72086e",
@@ -5277,13 +5537,13 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-15T15:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research"
    ],
    "status": "active",
-   "score": 1176
+   "score": 1110
   },
   {
    "id": "81239310dce4138f73905b34b16b6303efa45b267dab74725bc04ce11ba6252a",
@@ -5300,7 +5560,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1275
+   "score": 1209
   },
   {
    "id": "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
@@ -5317,7 +5577,7 @@
     "llm"
    ],
    "status": "active",
-   "score": 1275
+   "score": 1209
   },
   {
    "id": "b0ddd4a0b8bbb833b466fcaddaf7eb77dc732ec78ada0dda984567c8409f6a27",
@@ -5328,13 +5588,13 @@
    "sourceId": "google-ai-blog",
    "sourceName": "Google AI",
    "publishedAt": "2026-12-15T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "research"
    ],
    "status": "active",
-   "score": 1166
+   "score": 1100
   },
   {
    "id": "7890aa23c33f1d32858d7e30f146898457afd73e13214999725efff86a528d3a",
@@ -5345,13 +5605,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1066
+   "score": 1000
   },
   {
    "id": "c706dfed28deda2d9c10ea9ae26596de0a83fcc74e9e8244efd45462b9988fed",
@@ -5361,14 +5621,14 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T13:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform",
     "agent"
    ],
    "status": "active",
-   "score": 956
+   "score": 900
   },
   {
    "id": "8415512bddc301b79c1161b4e6de567360bd9e93aca80c737cf28d8df80f56b3",
@@ -5379,13 +5639,13 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-15T12:58:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
    ],
    "status": "active",
-   "score": 1055
+   "score": 1000
   },
   {
    "id": "414b2078a8b673de8a52098a74a93fd4c7ee33390cf58bd0443972164e120006",
@@ -5396,14 +5656,14 @@
    "sourceId": "cncf",
    "sourceName": "CNCF Blog",
    "publishedAt": "2026-12-15T12:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "cncf",
     "infra",
     "agent"
    ],
    "status": "active",
-   "score": 851
+   "score": 800
   },
   {
    "id": "f06994123d4382f1317974d80410d199b5fb5ac3ca7825bb8e04a20246abb7d0",
@@ -5420,7 +5680,7 @@
     "community"
    ],
    "status": "active",
-   "score": 1242
+   "score": 1200
   },
   {
    "id": "33f75fa8623c51b024d4cc1cc44ad641e11ebcb3c2e0ad4f134c343594e8db03",
@@ -5431,12 +5691,12 @@
    "sourceId": "deepmind",
    "sourceName": "DeepMind",
    "publishedAt": "2026-12-15T09:55:26.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "research"
    ],
    "status": "active",
-   "score": 1125
+   "score": 1100
   },
   {
    "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
@@ -5446,13 +5706,13 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T08:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
    ],
    "status": "active",
-   "score": 1306
+   "score": 1300
   },
   {
    "id": "cd2a8b9a13476cde76060d98d33bbb213143c692a56ea095a1e36c92cf945c11",
@@ -5462,7 +5722,7 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-15T07:01:50.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
@@ -5478,7 +5738,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T07:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5511,7 +5771,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-15T06:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -5528,7 +5788,7 @@
    "sourceId": "hn",
    "sourceName": "Hacker News",
    "publishedAt": "2026-12-15T04:20:48.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "startup",
     "community"
@@ -5645,7 +5905,7 @@
    "sourceId": "firebase-releases",
    "sourceName": "Firebase Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "firebase",
     "release"
@@ -5661,7 +5921,7 @@
    "sourceId": "stripe-engineering",
    "sourceName": "Stripe Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "payments",
     "infra"
@@ -5678,7 +5938,7 @@
    "sourceId": "kubernetes",
    "sourceName": "Kubernetes Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "kubernetes",
     "infra"
@@ -5694,7 +5954,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5710,7 +5970,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5726,7 +5986,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5742,7 +6002,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5758,7 +6018,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-15T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -5792,7 +6052,7 @@
    "sourceId": "cncf",
    "sourceName": "CNCF Blog",
    "publishedAt": "2026-12-14T21:54:37.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "cncf",
     "infra"
@@ -5858,7 +6118,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T20:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -5923,7 +6183,7 @@
    "sourceId": "azure-updates",
    "sourceName": "Azure Updates",
    "publishedAt": "2026-12-14T18:39:50.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "azure",
     "release"
@@ -6006,7 +6266,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -6022,7 +6282,7 @@
    "sourceId": "openai-blog",
    "sourceName": "OpenAI Blog",
    "publishedAt": "2026-12-14T18:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "openai",
     "research"
@@ -6071,7 +6331,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-14T17:18:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform",
@@ -6089,7 +6349,7 @@
    "sourceId": "cloudflare",
    "sourceName": "Cloudflare Blog",
    "publishedAt": "2026-12-14T17:16:25.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "infra"
    ],
@@ -6123,7 +6383,7 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-14T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
@@ -6140,7 +6400,7 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-14T17:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra"
@@ -6156,7 +6416,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-14T16:49:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -6276,7 +6536,7 @@
    "sourceId": "cloudflare",
    "sourceName": "Cloudflare Blog",
    "publishedAt": "2026-12-14T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "infra"
    ],
@@ -6292,7 +6552,7 @@
    "sourceId": "gcp-blog",
    "sourceName": "Google Cloud Blog",
    "publishedAt": "2026-12-14T14:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "gcp",
     "infra",
@@ -6326,7 +6586,7 @@
    "sourceId": "vercel",
    "sourceName": "Vercel Blog",
    "publishedAt": "2026-12-14T13:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
+   "ingestedAt": "2026-12-17T15:58:43.920Z",
    "tags": [
     "frontend",
     "platform"
@@ -6367,270 +6627,6 @@
    ],
    "status": "active",
    "score": 1200
-  },
-  {
-   "id": "f7e4c71be154cc589de0cac0053085c657d2047f3c63650aafd20c9208fae60e",
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates",
-   "canonicalUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "domain": "api-docs.deepseek.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T12:40:17.000Z",
-   "ingestedAt": "2026-12-15T06:19:57.492Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "37ce8cd554d4df03e0eaeec027d36be6b31f77adba28ea5f163104fed6954122",
-   "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
-   "url": "https://cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company",
-   "canonicalUrl": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
-   "domain": "cncf.io",
-   "sourceId": "cncf",
-   "sourceName": "CNCF Blog",
-   "publishedAt": "2026-12-14T12:30:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "cncf",
-    "infra"
-   ],
-   "status": "active",
-   "score": 800
-  },
-  {
-   "id": "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "domain": "openai.com",
-   "sourceId": "openai-blog",
-   "sourceName": "OpenAI Blog",
-   "publishedAt": "2026-12-14T12:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "openai",
-    "research"
-   ],
-   "status": "active",
-   "score": 1300
-  },
-  {
-   "id": "8eebb134502c585bf967e01af8fa599073efa4f05c8dd81f171e61c204166ffc",
-   "title": "Trisecting an Angle with Origami",
-   "url": "https://plus.maths.org/trisecting-angle-origami",
-   "domain": "plus.maths.org",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T11:43:46.000Z",
-   "ingestedAt": "2026-12-16T02:33:08.003Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "b76001cfd72fc3179cf9de87f5a6e76ca9551d74b64f45169680c2ec582b5132",
-   "title": "Builds now finish 8s faster at P99",
-   "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
-   "domain": "vercel.com",
-   "sourceId": "vercel",
-   "sourceName": "Vercel Blog",
-   "publishedAt": "2026-12-14T07:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "frontend",
-    "platform"
-   ],
-   "status": "active",
-   "score": 900
-  },
-  {
-   "id": "7d4ef5d4c4f066a4c7f70a5454979367decf1c7e42144ae39ef6ddbc5f396e4e",
-   "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
-   "url": "https://metastatus.com",
-   "canonicalUrl": "https://metastatus.com/",
-   "domain": "metastatus.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T05:34:22.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community",
-    "status"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "651830608a0f73a4b32c6c566cbf39797c30a0349953991a7d367af47ac51987",
-   "title": "Rilke in Spain and the Spirit World",
-   "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
-   "canonicalUrl": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-   "domain": "publicdomainreview.org",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T04:59:19.000Z",
-   "ingestedAt": "2026-12-17T02:42:00.429Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "110776e482dbdcc2ae4400564110db2a2a699a0e4406fe8df375720130ae5300",
-   "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
-   "url": "https://github.com/JustDashboard/Just-Dashboard",
-   "domain": "github.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T04:45:40.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-   "canonicalUrl": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "domain": "kidscreen.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T01:37:28.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "85e19c4d57718015d1da74ef1a79d43e3319ab7ca8b0067659cdf141d8118469",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "url": "https://colo.to/vtv.html",
-   "domain": "colo.to",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:45:48.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "115d89ebf003ffd40aa32512f780750b2d5162cfc808bd48138f0f214c9b7f04",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
-   "canonicalUrl": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "domain": "darrelherbst.com",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:33:06.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "ef5dddef6885005aeced8e23682f44adcb5a67dec95f3d8f948880a7c588130c",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "domain": "nvd.nist.gov",
-   "sourceId": "hn",
-   "sourceName": "Hacker News",
-   "publishedAt": "2026-12-14T00:31:21.000Z",
-   "ingestedAt": "2026-12-14T08:41:54.294Z",
-   "tags": [
-    "startup",
-    "community"
-   ],
-   "status": "active",
-   "score": 1200
-  },
-  {
-   "id": "42a5e3704e0e08d77a589a57417c6a88bb3630fbdc18fd73b26864833c8e93c8",
-   "title": "Expanding Stripe Radar to protect AI companies from token abuse",
-   "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-   "domain": "stripe.com",
-   "sourceId": "stripe-engineering",
-   "sourceName": "Stripe Blog",
-   "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "payments",
-    "infra"
-   ],
-   "status": "active",
-   "score": 1000
-  },
-  {
-   "id": "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "domain": "openai.com",
-   "sourceId": "openai-blog",
-   "sourceName": "OpenAI Blog",
-   "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "openai",
-    "research"
-   ],
-   "status": "active",
-   "score": 1300
-  },
-  {
-   "id": "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "domain": "openai.com",
-   "sourceId": "openai-blog",
-   "sourceName": "OpenAI Blog",
-   "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "openai",
-    "research"
-   ],
-   "status": "active",
-   "score": 1300
-  },
-  {
-   "id": "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "domain": "openai.com",
-   "sourceId": "openai-blog",
-   "sourceName": "OpenAI Blog",
-   "publishedAt": "2026-12-14T00:00:00.000Z",
-   "ingestedAt": "2026-12-17T09:25:39.870Z",
-   "tags": [
-    "openai",
-    "research",
-    "agent"
-   ],
-   "status": "active",
-   "score": 1300
   }
  ]
 }
